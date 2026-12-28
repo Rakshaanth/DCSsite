@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Careers · DCS Decorations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Hanken+Grotesk:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f5f1;--fg:#1a1a1a;--mut:#5c5a56;--line:#d8d4cc}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--fg);font-family:"Hanken Grotesk","Helvetica Neue",Arial,sans-serif;font-weight:300}
+a{color:inherit}
+[hidden]{display:none!important}
+.disp{font-family:"Libre Caslon Display","Didot",Georgia,serif;font-weight:400}
+.cap{font-size:11px;letter-spacing:.24em;text-transform:uppercase;font-weight:400}
+.mut{color:var(--mut)}
+.hdr{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:18px 40px;background:color-mix(in srgb,var(--bg) 90%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hdr a{text-decoration:none}
+.hdr .wm{font-size:18px;letter-spacing:.34em}
+.hdr nav{display:flex;gap:28px}
+main{max-width:1180px;margin:0 auto;padding:0 40px}
+.top{padding:140px 0 90px}
+.top h1{margin:0;font-size:clamp(64px,11vw,170px);line-height:.9;letter-spacing:-.02em}
+.top p{margin:28px 0 0;font-size:18px}
+.roles{border-top:1px solid var(--line)}
+.role{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:24px 80px;padding:56px 0;border-bottom:1px solid var(--line)}
+.role h2{margin:0 0 14px;font-size:clamp(28px,3vw,42px);line-height:1.1}
+.role .pay{font-size:15px}
+.role p{margin:0 0 18px;font-size:17px;line-height:29px}
+.role ul{margin:0 0 24px;padding-left:18px;font-size:16px;line-height:27px;color:#3a3936}
+.role a.go{font-size:11px;letter-spacing:.24em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:5px}
+@media (max-width:820px){.role{grid-template-columns:1fr;padding:44px 0}}
+.apply{padding:140px 0 160px;display:grid;grid-template-columns:1fr 1.4fr;gap:60px 100px;align-items:start}
+.apply h2{margin:0;font-size:clamp(40px,5vw,72px);line-height:1}
+form{display:grid;grid-template-columns:1fr 1fr;gap:36px 32px}
+.field{display:flex;flex-direction:column;gap:10px}
+.field.full{grid-column:1/-1}
+.field label{font-size:11px;letter-spacing:.24em;text-transform:uppercase;font-weight:400;color:var(--mut)}
+.field input,.field select{font:inherit;font-size:16px;font-weight:300;padding:10px 0;border:0;border-bottom:1px solid var(--mut);background:transparent;color:var(--fg);border-radius:0;-webkit-appearance:none;appearance:none}
+.field input:focus,.field select:focus{outline:2px solid var(--fg);outline-offset:4px}
+.file{display:flex;align-items:center;gap:16px;padding:14px 0;border-bottom:1px solid var(--mut);cursor:pointer}
+.file input{position:absolute;opacity:0;width:1px;height:1px}
+.file .b{font-size:11px;letter-spacing:.24em;text-transform:uppercase;border:1px solid var(--fg);padding:9px 16px;white-space:nowrap}
+.file:focus-within{outline:2px solid var(--fg);outline-offset:4px}
+.file span.n{font-size:15px;text-transform:none;letter-spacing:0;color:var(--mut);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mag{font:inherit;font-size:12px;letter-spacing:.26em;text-transform:uppercase;background:transparent;color:var(--fg);border:1px solid var(--fg);padding:18px 44px;min-height:52px;cursor:pointer;transition:background .4s,color .4s;justify-self:start}
+.mag:hover{background:var(--fg);color:var(--bg)}
+.note{grid-column:1/-1;margin:0;font-size:14px;line-height:24px}
+#done{font-size:17px;line-height:29px;max-width:520px}
+footer{border-top:1px solid var(--line);padding:40px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;font-size:13px;color:var(--mut)}
+footer a{text-decoration:none}
+@media (max-width:820px){
+ .hdr{padding:14px 20px}.hdr .wm{font-size:14px;letter-spacing:.2em}.hdr nav{gap:16px}
+ main{padding:0 20px}.top{padding:90px 0 60px}
+ .apply{grid-template-columns:1fr;padding:100px 0 120px}
+ form{grid-template-columns:1fr}
+ footer{padding:32px 20px}
+}
+</style>
+</head>
+<body>
+<header class="hdr">
+  <a href="index.html" class="disp wm">DCS DECORATIONS</a>
+  <nav><a href="gallery.html" class="cap">Gallery</a><a href="index.html" class="cap">Home</a></nav>
+</header>
+<main>
+  <section class="top">
+    <h1 class="disp">Work with<br>the house</h1>
+    <p class="mut">In Chennai. In person. Freshers welcome.</p>
+  </section>
+
+  <section class="roles" aria-label="Open roles">
+    <article class="role">
+      <div><h2 class="disp">Designer, 2D and 3D</h2><span class="mut pay">Full time · ₹25,000–30,000 a month</span></div>
+      <div>
+        <p>You draw each wedding before it is built: mood boards, stage and mandapam layouts, 3D renders for families, invitations and signage.</p>
+        <ul>
+          <li>A portfolio that shows you can make something beautiful, in any medium</li>
+          <li>Any of Photoshop, Illustrator, Blender, SketchUp or 3ds Max. We teach the rest</li>
+        </ul>
+        <a href="#apply" class="go" data-role="Designer, 2D and 3D">Apply for this role</a>
+      </div>
+    </article>
+    <article class="role">
+      <div><h2 class="disp">On-site event manager</h2><span class="mut pay">Full time · ₹25,000–30,000 a month</span></div>
+      <div>
+        <p>You run the floor: crews, vendors, deliveries and timings, from setup the night before to teardown after. When something goes wrong at 2 a.m., you fix it before anyone notices.</p>
+        <ul>
+          <li>Calm under pressure, and organised</li>
+          <li>Tamil and English</li>
+          <li>Late nights and weekends in the wedding season</li>
+          <li>Event or hotel management a plus</li>
+        </ul>
+        <a href="#apply" class="go" data-role="On-site event manager">Apply for this role</a>
+      </div>
+    </article>
+    <article class="role">
+      <div><h2 class="disp">Social media intern</h2><span class="mut pay">Two places · ₹5,000 a month, or ₹1,000 a day on site</span></div>
+      <div>
+        <p>You film our setups and weddings, cut the reels, and help run our Instagram.</p>
+        <ul>
+          <li>Reels or videos you have made. Send the link</li>
+          <li>A good phone or a camera, and CapCut, Premiere or similar</li>
+          <li>Free on some evenings and weekends</li>
+        </ul>
+        <a href="#apply" class="go" data-role="Social media intern">Apply for this role</a>
+      </div>
+    </article>
+  </section>
+
+  <section class="apply" id="apply">
+    <h2 class="disp">Apply</h2>
+    <div>
+      <form id="f">
+        <div class="field"><label for="nm">Name</label><input id="nm" required autocomplete="name"></div>
+        <div class="field"><label for="ph">Phone</label><input id="ph" type="tel" required autocomplete="tel"></div>
+        <div class="field full"><label for="rl">Role</label>
+          <select id="rl" required>
+            <option value="">Choose a role</option>
+            <option>Designer, 2D and 3D</option>
+            <option>On-site event manager</option>
+            <option>Social media intern</option>
+          </select>
+        </div>
+        <div class="field full"><label for="pf">Portfolio or Instagram link</label><input id="pf" type="url" placeholder="https://"></div>
+        <div class="field full"><label for="cv">CV</label>
+          <label class="file" for="cv"><input id="cv" type="file" accept=".pdf,.doc,.docx,.jpg,.jpeg,.png"><span class="b">Upload CV</span><span class="n" id="cvn">PDF or Word</span></label>
+        </div>
+        <button type="submit" class="mag">Send on WhatsApp</button>
+        <p class="note mut">Your application opens in WhatsApp, ready to send.</p>
+      </form>
+      <p id="done" class="mut" hidden></p>
+    </div>
+  </section>
+</main>
+<footer>
+  <span class="disp" style="letter-spacing:.3em;color:var(--fg)">DCS DECORATIONS</span>
+  <span>No. 5, Irusappa Gramani Street, Chennai 600005</span>
+  <a href="tel:+918976561061">+91 89765 61061</a>
+</footer>
+<script>
+(function(){
+  var NUM='918976561061',f=document.getElementById('f'),cv=document.getElementById('cv'),cvn=document.getElementById('cvn'),done=document.getElementById('done');
+  [].forEach.call(document.querySelectorAll('[data-role]'),function(a){a.addEventListener('click',function(){document.getElementById('rl').value=a.dataset.role;});});
+  cv.addEventListener('change',function(){cvn.textContent=cv.files[0]?cv.files[0].name:'PDF or Word';});
+  function v(id){return document.getElementById(id).value.trim();}
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var file=cv.files[0];
+    var msg='Job application, DCS\n\nName: '+v('nm')+'\nPhone: '+v('ph')+'\nRole: '+v('rl')+(v('pf')?'\nPortfolio: '+v('pf'):'')+(file?'\nCV: attached':'');
+    var wa='https://wa.me/'+NUM+'?text='+encodeURIComponent(msg);
+    // Phones: send the CV file and details together through the share sheet
+    if(file&&navigator.canShare&&navigator.canShare({files:[file]})){
+      navigator.share({files:[file],text:msg}).then(function(){
+        finish('Sent. Choose DCS Decorations (+91 89765 61061) in WhatsApp if you have not already. The house will call you.');
+      }).catch(function(){ openWa(wa,file); });
+      return;
+    }
+    openWa(wa,file);
+  });
+  function openWa(wa,file){
+    window.open(wa,'_blank','noopener');
+    finish(file?'WhatsApp is open with your details. Attach your CV in that chat and press send. <a href="'+wa+'">Open WhatsApp again</a>.':'WhatsApp is open with your details. Press send there. <a href="'+wa+'">Open WhatsApp again</a>.');
+  }
+  function finish(t){f.hidden=true;done.innerHTML=t;done.hidden=false;}
+})();
+</script>
+</body>
+</html>
